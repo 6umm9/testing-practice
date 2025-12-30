@@ -1,0 +1,24 @@
+{
+  "name": "testing-practice",
+  "version": "1.0.0",
+  "description": "For the javascript testing project in the Odin",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/6umm9/testing-practice.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/6umm9/testing-practice/issues"
+  },
+  "homepage": "https://github.com/6umm9/testing-practice#readme",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
